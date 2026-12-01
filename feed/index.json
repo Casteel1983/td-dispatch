@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T12:30:29",
+ "updated": "2026-12-01T17:00:30",
  "runs": [
   {
    "day": "2026-12-01",
    "run": "morning",
-   "orders": 65,
+   "orders": 67,
    "files": [
     "Local.txt",
     "Route-3.txt",
@@ -19,7 +19,7 @@
   {
    "day": "2026-12-01",
    "run": "afternoon",
-   "orders": 30,
+   "orders": 38,
    "files": [
     "Local.txt",
     "Route-3.txt",
@@ -28,6 +28,14 @@
     "Route-7.txt",
     "Route-8.txt",
     "dailyplan.csv"
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "run": "local",
+   "orders": 23,
+   "files": [
+    "Local.txt"
    ]
   },
   {
