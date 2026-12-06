@@ -121,6 +121,41 @@
     });
   }
 
+  // New customers and route changes from Freyr (feed/customers.json, made nightly by customers_feed.py). Adds customers that are not in the
+  // built-in list (with their coordinates) and moves customers whose orders now ship on another route. A customer you saved or edited in this
+  // browser (td_custom_customers) is never changed, and nothing here is written anywhere.
+  function mergeCustomers() {
+    if (typeof CUSTOMERS === 'undefined' || typeof ROUTES_DATA === 'undefined') return;
+    getText('customers.json').then(function (t) {
+      var f = JSON.parse(t), saved = {}, added = 0, moved = 0;
+      try { saved = JSON.parse(localStorage.getItem('td_custom_customers') || '{}'); } catch (e) { saved = {}; }
+      Object.keys(f.customers || {}).forEach(function (k) {
+        if (CUSTOMERS[k]) return;
+        var c = f.customers[k];
+        if (c.CustomerNumber !== '' && !isNaN(c.CustomerNumber)) c.CustomerNumber = Number(c.CustomerNumber);
+        CUSTOMERS[k] = c;
+        var list = c.Route && ROUTES_DATA[c.Route];
+        if (list && !list.some(function (x) { return String(x.CustomerNumber) === k; })) list.push(c);
+        added++;
+      });
+      Object.keys(f.route_changes || {}).forEach(function (k) {
+        var c = CUSTOMERS[k], to = f.route_changes[k].to;
+        if (!c || saved[k] || c.Route === to || !ROUTES_DATA[to]) return;
+        var from = c.Route, entry = c;
+        if (ROUTES_DATA[from]) {
+          var i = ROUTES_DATA[from].findIndex(function (x) { return String(x.CustomerNumber) === k; });
+          if (i >= 0) entry = ROUTES_DATA[from].splice(i, 1)[0];
+        }
+        entry.Route = to; c.Route = to;
+        if (!ROUTES_DATA[to].some(function (x) { return String(x.CustomerNumber) === k; })) ROUTES_DATA[to].push(entry);
+        moved++;
+      });
+      window.FREYR_CUSTOMERS = { added: added, moved: moved };
+      if (added || moved) say('Freyr customers: ' + added + ' added, ' + moved + ' moved to a new route');
+    }).catch(function (err) { if (err.status !== 404) console.warn('Freyr customers not loaded:', err.message); });
+  }
+
+  mergeCustomers();
   loadIndex();
   setInterval(ensureUi, 1500);
   setInterval(loadIndex, 5 * 60 * 1000);
