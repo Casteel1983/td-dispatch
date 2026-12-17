@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:00:34",
+ "updated": "2026-12-17T12:00:43",
  "runs": [
   {
    "day": "2026-12-17",
@@ -12,6 +12,19 @@
     "Route-5.txt",
     "Route-6.txt",
     "Route-7.txt",
+    "Route-8.txt",
+    "dailyplan.csv"
+   ]
+  },
+  {
+   "day": "2026-12-17",
+   "run": "afternoon",
+   "orders": 25,
+   "files": [
+    "Local.txt",
+    "Route-3.txt",
+    "Route-4.txt",
+    "Route-5.txt",
     "Route-8.txt",
     "dailyplan.csv"
    ]
