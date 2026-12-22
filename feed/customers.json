@@ -1870,6 +1870,23 @@
    "lat": 29.063216,
    "lon": -82.067
   },
+  "2000117": {
+   "Address1": "1673 OLD QUITMAN RD",
+   "Address2": "",
+   "City": "ADEL",
+   "CompanyName": "J. M. AUTO REPAIR",
+   "ContactName": "",
+   "CustomerNumber": "2000117",
+   "Door": "",
+   "Route": "Route 4",
+   "State": "GA",
+   "StopNum": null,
+   "Zip": "31620",
+   "geo": "census",
+   "isNew": true,
+   "lat": 31.104137,
+   "lon": -83.43616
+  },
   "200230": {
    "Address1": "1129 E SHOTWELL",
    "Address2": "PO BOX 414",
@@ -2339,6 +2356,10 @@
    "to": "Route 5"
   },
   "200502": {
+   "from": "Route 1",
+   "to": "Route 5"
+  },
+  "200539": {
    "from": "Route 1",
    "to": "Route 5"
   },
