@@ -17,23 +17,6 @@
    "lat": 31.928479,
    "lon": -82.681156
   },
-  "101414": {
-   "Address1": "1158 SUITE J",
-   "Address2": "PO BOX 611",
-   "City": "BAXLEY",
-   "CompanyName": "2 FENDER AND FENDER  LLC",
-   "ContactName": "",
-   "CustomerNumber": "101414",
-   "Door": "",
-   "Route": "Route 5",
-   "State": "GA",
-   "StopNum": null,
-   "Zip": "31515",
-   "geo": "zip",
-   "isNew": true,
-   "lat": 31.77732,
-   "lon": -82.349053
-  },
   "101449": {
    "Address1": "10448 ATLANTIC BLVD",
    "Address2": "",
