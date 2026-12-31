@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-30T23:46:25",
+ "updated": "2026-12-31T06:00:52",
  "runs": [
+  {
+   "day": "2026-12-31",
+   "run": "morning",
+   "orders": 38,
+   "files": [
+    "Local.txt",
+    "Route-3.txt",
+    "Route-4.txt",
+    "Route-5.txt",
+    "Route-6.txt",
+    "Route-7.txt",
+    "dailyplan.csv"
+   ]
+  },
   {
    "day": "2026-12-30",
    "run": "morning",
@@ -312,43 +326,6 @@
    "day": "2026-12-17",
    "run": "local",
    "orders": 27,
-   "files": [
-    "Local.txt"
-   ]
-  },
-  {
-   "day": "2026-12-16",
-   "run": "morning",
-   "orders": 50,
-   "files": [
-    "Local.txt",
-    "Route-3.txt",
-    "Route-4.txt",
-    "Route-5.txt",
-    "Route-6.txt",
-    "Route-7.txt",
-    "Route-8.txt",
-    "dailyplan.csv"
-   ]
-  },
-  {
-   "day": "2026-12-16",
-   "run": "afternoon",
-   "orders": 26,
-   "files": [
-    "Local.txt",
-    "Route-3.txt",
-    "Route-4.txt",
-    "Route-5.txt",
-    "Route-7.txt",
-    "Route-8.txt",
-    "dailyplan.csv"
-   ]
-  },
-  {
-   "day": "2026-12-16",
-   "run": "local",
-   "orders": 17,
    "files": [
     "Local.txt"
    ]
